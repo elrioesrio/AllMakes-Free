@@ -1,0 +1,18 @@
+# Build output - upload the .exe / release zip under GitHub "Releases", not in the repo
+*.exe
+*.zip
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# User data / logs created by the app
+config.json
+ram_log_*.csv
+ram_health_*.txt
+*_checklist.txt
